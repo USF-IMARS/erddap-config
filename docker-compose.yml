@@ -39,8 +39,7 @@ services:
       - erddap-data-volume:/erddapData
 
       # erddap content incl. setup.xml & datasets.xml :
-      - '/root/docker_volumes/erddap-config/setup.xml:/usr/local/tomcat/content/erddap/setup.xml'
-      - '/root/docker_volumes/erddap-config/datasets.xml:/usr/local/tomcat/content/erddap/datasets.xml'
+      - '/root/docker_volumes/erddap-config:/usr/local/tomcat/content/erddap'
 
       # modified tomcat web.xml :
       - '/root/docker_volumes/erddap-config/web.xml:/usr/local/tomcat/conf/web.xml'
